@@ -1,9 +1,11 @@
+
+
 # VulkanTest
 ![VulkanLogo](images/vulkan_logo.png "Логотип Vulkan API")
 
 Описание.
 ------------
-Здесь можно найти уроки и сэмплы по Vulkan API.
+Здесь можно найти уроки и сэмплы по Vulkan API (Windows).
 
 [Перейти к урокам][Tutorial]
 
